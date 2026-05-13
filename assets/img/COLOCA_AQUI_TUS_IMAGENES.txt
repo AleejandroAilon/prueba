@@ -1,0 +1,7 @@
+Agrega aquí tus imágenes con estos nombres:
+logo-seima.png
+hero-industrial.jpg
+cta-industrial.jpg
+about-industrial.jpg
+historia-seima.jpg
+newsletter.jpg

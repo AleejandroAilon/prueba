@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEIMA | Soluciones Industriales</title>
+
+  <!-- Fuente profesional desde Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS principal -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- =========================
+       ENCABEZADO SUPERIOR
+  ========================== -->
+  <header class="topbar">
+    <div class="container topbar-content">
+      <div class="topbar-item"><i class="fa-solid fa-phone"></i> +(502) 2319 9494</div>
+      <div class="topbar-item"><i class="fa-solid fa-envelope"></i> info@seima.com.gt</div>
+      <div class="topbar-item"><i class="fa-regular fa-clock"></i> Lun - Vie 8:00 am - 5:00 pm</div>
+      <div class="topbar-social">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-solid fa-message"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================
+       NAVBAR
+  ========================== -->
+  <nav class="navbar">
+    <div class="container navbar-content">
+      <a href="index.html" class="logo">
+        <img src="assets/img/logo-seima.png" alt="Logo SEIMA" onerror="this.style.display='none'">
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="#">Catálogo adhesivo</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#">Ubicación</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#" class="login-btn">Iniciar Sesión</a>
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <i class="fa-solid fa-cart-shopping"></i>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =========================
+       PÁGINA PRINCIPAL: NuevoLanding
+  ========================== -->
+  <main>
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <div class="hero-text reveal">
+          <h1>Soluciones industriales que optimizan tu productividad</h1>
+          <p>Equipos industriales, mantenimiento preventivo y repuestos especializados para empresas en Guatemala.</p>
+
+          <div class="hero-buttons">
+            <a href="conoce-mas.html" class="btn btn-outline">Conoce más</a>
+            <button class="btn btn-primary" data-open-quote>Solicitar cotización</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats reveal">
+      <div class="container stats-grid">
+        <div><h3>30+</h3><p>Años de experiencia</p></div>
+        <div><h3>500+</h3><p>Clientes satisfechos</p></div>
+        <div><h3>24/7</h3><p>Soporte técnico</p></div>
+        <div><h3>100%</h3><p>Compromiso con la calidad</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="servicios">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Nuestros servicios</h2>
+          <p>Soluciones integrales para tu operación.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+            <h3>Mantenimiento</h3>
+            <p>Servicio preventivo y correctivo para asegurar la eficiencia y vida útil de tus equipos.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <i class="fa-regular fa-lightbulb"></i>
+            <h3>Desarrollo e innovación</h3>
+            <p>Tecnologías avanzadas que impulsan el desarrollo de tus operaciones.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <i class="fa-solid fa-check"></i>
+            <h3>Repuestos originales</h3>
+            <p>Catálogo de repuestos originales para garantizar el funcionamiento continuo.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <i class="fa-solid fa-headset"></i>
+            <h3>Soporte técnico</h3>
+            <p>Atención especializada y acompañamiento en cada etapa de tu proyecto.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="brands section-soft">
+      <div class="container">
+        <h2 class="center-title reveal">Marcas que respaldan nuestra calidad</h2>
+        <div class="brand-row reveal">
+          <div class="brand-placeholder">METROVAC</div>
+          <div class="brand-placeholder">DOMUS</div>
+          <div class="brand-placeholder">NLB Corp</div>
+          <div class="brand-placeholder">GOODWAY</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="container">
+        <h2 class="center-title reveal">Lo que dicen nuestros clientes</h2>
+        <div class="testimonial-grid">
+          <article class="testimonial-card reveal">
+            <i class="fa-solid fa-quote-left"></i>
+            <p>SEIMA nos ha brindado soluciones confiables y equipos de alta calidad que han optimizado nuestras operaciones.</p>
+            <strong>Julio Pérez</strong>
+          </article>
+          <article class="testimonial-card reveal">
+            <i class="fa-solid fa-quote-left"></i>
+            <p>Su servicio técnico y atención personalizada hacen la diferencia. Totalmente recomendados.</p>
+            <strong>María López</strong>
+          </article>
+          <article class="testimonial-card reveal">
+            <i class="fa-solid fa-quote-left"></i>
+            <p>Excelente soporte y productos originales, siempre disponibles cuando lo necesitamos.</p>
+            <strong>Ricardo Méndez</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="cta-overlay"></div>
+      <div class="container cta-content reveal">
+        <i class="fa-solid fa-people-group"></i>
+        <div>
+          <h2>¿Necesitas una asesoría o cotización?</h2>
+          <p>Nuestro equipo está listo para ayudarte.</p>
+        </div>
+        <button class="btn btn-primary" data-open-contact>Contáctanos ahora</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>SEIMA</h3>
+        <p>Somos un grupo de profesionales que nos esforzamos todos los días por solucionar las necesidades de mantenimiento industrial y comercial.</p>
+        <div class="footer-social">
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-solid fa-message"></i>
+        </div>
+      </div>
+
+      <div>
+        <h4>Navegación</h4>
+        <a href="index.html">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#">Tienda Mantenimiento</a>
+        <a href="#">Proveedores</a>
+      </div>
+
+      <div>
+        <h4>Servicios</h4>
+        <a href="#">Mantenimiento</a>
+        <a href="#">Desarrollo e innovación</a>
+        <a href="#">Repuestos originales</a>
+        <a href="#">Soporte técnico</a>
+      </div>
+
+      <div>
+        <h4>Contacto</h4>
+        <p><i class="fa-solid fa-location-dot"></i> Blvd. Los Próceres 19-08, Ciudad de Guatemala</p>
+        <p><i class="fa-solid fa-phone"></i> +(502) 2319 9494</p>
+        <p><i class="fa-solid fa-envelope"></i> info@seima.com.gt</p>
+      </div>
+
+      <div>
+        <h4>Boletín informativo</h4>
+        <p>Recibe nuestras actualizaciones y promociones.</p>
+        <form class="subscribe-form">
+          <input type="email" placeholder="Tu correo electrónico" required>
+          <button type="submit">Suscribirme</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      Copyright © 2026 SEIMA Suministros de Equipo Industrial y Mantenimiento S. A. Todos los derechos reservados. | Análisis de Sistemas I
+    </div>
+  </footer>
+
+  <!-- =========================
+       MODAL: SOLICITAR COTIZACIÓN
+  ========================== -->
+  <div class="modal-overlay" id="quoteModal" aria-hidden="true">
+    <div class="modal modal-large">
+      <button class="modal-close" data-close-quote aria-label="Cerrar formulario"><i class="fa-solid fa-xmark"></i></button>
+
+      <div class="modal-header">
+        <h2>Solicitar cotización</h2>
+        <p>Completa el formulario y uno de nuestros asesores te contactará.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step active" data-step-indicator="1"><span>1</span><p>Información general</p></div>
+        <div class="step" data-step-indicator="2"><span>2</span><p>Detalles del requerimiento</p></div>
+        <div class="step" data-step-indicator="3"><span>3</span><p>Confirmación</p></div>
+      </div>
+
+      <form id="quoteForm">
+        <!-- PASO 1 -->
+        <section class="form-step active" data-step="1">
+          <div class="form-grid">
+            <label>Nombre completo *<input name="nombre" type="text" placeholder="Ej. Juan Pérez" required></label>
+            <label>Empresa *<input name="empresa" type="text" placeholder="Ej. Empresa S. A." required></label>
+            <label>Correo electrónico *<input name="correo" type="email" placeholder="ejemplo@empresa.com" required></label>
+            <label>Teléfono / WhatsApp *<input name="telefono" type="tel" placeholder="Ej. 1234-5678" required></label>
+            <label>Departamento *<input name="departamento" type="text" required></label>
+            <label>Ciudad *<input name="ciudad" type="text" required></label>
+          </div>
+          <div class="form-actions">
+            <small>Campos obligatorios *</small>
+            <button type="button" class="btn btn-primary" data-next-step>Siguiente <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </section>
+
+        <!-- PASO 2 -->
+        <section class="form-step" data-step="2">
+          <div class="form-grid">
+            <label>Tipo de servicio / Producto *
+              <select name="tipoServicio" required>
+                <option value="">Seleccione</option>
+                <option>Mantenimiento preventivo</option>
+                <option>Mantenimiento correctivo</option>
+                <option>Repuestos originales</option>
+                <option>Equipo industrial</option>
+                <option>Adhesivos industriales</option>
+              </select>
+            </label>
+
+            <label>Categoría *
+              <select name="categoria" required>
+                <option value="">Seleccione</option>
+                <option>Equipo</option>
+                <option>Servicio</option>
+                <option>Repuesto</option>
+                <option>Adhesivo</option>
+              </select>
+            </label>
+
+            <label class="full">Descripción del requerimiento *
+              <textarea name="descripcion" placeholder="Describe tu necesidad o requerimiento con el mayor detalle posible..." required></textarea>
+            </label>
+
+            <label>Cantidad aproximada *
+              <input name="cantidad" type="text" placeholder="Ej. 2 máquinas, 5 unidades, etc." required>
+            </label>
+
+            <label>Fecha requerida (opcional)
+              <input name="fecha" type="date">
+            </label>
+
+            <label class="file-box full">
+              <input name="archivo" type="file" accept=".pdf,.jpg,.jpeg,.png">
+              <i class="fa-solid fa-upload"></i>
+              <span>Arrastra tu archivo aquí o selecciona un archivo</span>
+              <small>Formatos aceptados: PDF, JPG, PNG (Máx. 5MB)</small>
+            </label>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" class="btn btn-light" data-prev-step>Anterior</button>
+            <div>
+              <small>Campos obligatorios *</small>
+              <button type="button" class="btn btn-primary" data-next-step>Siguiente <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </section>
+
+        <!-- PASO 3 -->
+        <section class="form-step" data-step="3">
+          <div class="success-box">
+            <i class="fa-regular fa-circle-check"></i>
+            <h3>¡Gracias! Tu solicitud ha sido enviada.</h3>
+            <p>Hemos recibido tu información correctamente. En breve, uno de nuestros asesores se pondrá en contacto contigo para brindarte una cotización personalizada.</p>
+          </div>
+
+          <h3 class="next-title">¿Qué sigue?</h3>
+          <div class="next-grid">
+            <article><i class="fa-solid fa-clipboard-check"></i><h4>Revisión</h4><p>Nuestro equipo revisará tu solicitud y la información proporcionada.</p></article>
+            <article><i class="fa-solid fa-file-invoice-dollar"></i><h4>Cotización</h4><p>Te enviaremos una propuesta personalizada según tus requerimientos.</p></article>
+            <article><i class="fa-brands fa-whatsapp"></i><h4>Contacto</h4><p>Un asesor se comunicará contigo para resolver dudas y confirmar detalles.</p></article>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" class="btn btn-light" data-prev-step>Anterior</button>
+            <button type="button" class="btn btn-primary" id="finishQuote">Realizado</button>
+          </div>
+        </section>
+      </form>
+    </div>
+  </div>
+
+  <!-- =========================
+       MODAL: CONTACTO
+  ========================== -->
+  <div class="modal-overlay" id="contactModal" aria-hidden="true">
+    <div class="modal modal-large">
+      <button class="modal-close" data-close-contact aria-label="Cerrar formulario"><i class="fa-solid fa-xmark"></i></button>
+
+      <div class="modal-header">
+        <h2>Contáctanos ahora</h2>
+        <p>Estamos listos para ayudarte. Envíanos tu mensaje.</p>
+      </div>
+
+      <form id="contactForm">
+        <div class="form-grid">
+          <label>Nombre completo *<input type="text" name="contactNombre" placeholder="Ej. Juan Pérez" required></label>
+          <label>Empresa<input type="text" name="contactEmpresa" placeholder="Ej. Empresa S. A."></label>
+          <label>Correo electrónico *<input type="email" name="contactCorreo" placeholder="ejemplo@empresa.com" required></label>
+          <label>Teléfono / WhatsApp *<input type="tel" name="contactTelefono" placeholder="Ej. 1234-5678" required></label>
+          <label class="full">Asunto *
+            <select name="contactAsunto" required>
+              <option value="">Selecciona un asunto</option>
+              <option>Cotización</option>
+              <option>Servicio técnico</option>
+              <option>Repuestos</option>
+              <option>Información general</option>
+            </select>
+          </label>
+          <label class="full">Mensaje *
+            <textarea name="contactMensaje" placeholder="Cuéntanos cómo podemos ayudarte..." required></textarea>
+          </label>
+        </div>
+
+        <div class="form-actions right">
+          <button type="submit" class="btn btn-primary">Enviar mensaje <i class="fa-regular fa-paper-plane"></i></button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- =========================
+       ALERTA PERSONALIZADA AL CERRAR CON DATOS
+  ========================== -->
+  <div class="modal-overlay" id="confirmExitModal" aria-hidden="true">
+    <div class="modal modal-small">
+      <div class="alert-icon warning"><i class="fa-solid fa-triangle-exclamation"></i></div>
+      <h3>¿Quieres salir del formulario?</h3>
+      <p>Si cierras esta ventana se perderán los datos registrados.</p>
+      <div class="alert-actions">
+        <button class="btn btn-light" id="cancelExit">Cancelar</button>
+        <button class="btn btn-danger" id="confirmExit">Salir</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================
+       NOTIFICACIÓN GENERAL
+  ========================== -->
+  <div class="modal-overlay" id="notificationModal" aria-hidden="true">
+    <div class="modal modal-small">
+      <button class="modal-close" id="closeNotification" aria-label="Cerrar notificación"><i class="fa-solid fa-xmark"></i></button>
+      <div class="alert-icon success"><i class="fa-regular fa-circle-check"></i></div>
+      <h3 id="notificationTitle">¡Gracias!</h3>
+      <p id="notificationText">Tu solicitud se ha enviado correctamente.</p>
+      <button class="btn btn-primary" id="acceptNotification">Aceptar</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
